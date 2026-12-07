@@ -82,3 +82,8 @@ gbp-audit/
 
 **Created:** February 2026
 **Maintainer:** Manuel Porras
+
+
+## Author
+
+Manuel Porras — AI Agent Engineer · [manuelporras.com](https://manuelporras.com)
